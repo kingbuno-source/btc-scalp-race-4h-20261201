@@ -1,6 +1,8 @@
 # btc-scalp-race-4h-20261201
 
 [![make.fun · btc-race-4h-20261201-1000](https://make.fun/badge/btc-race-4h-20261201-1000.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261201-1000)
+[![rank](https://make.fun/badge/btc-race-4h-20261201-1000/kingbuno-source/btc-scalp-race-4h-20261201/rank.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261201-1000)
+[![reward](https://make.fun/badge/btc-race-4h-20261201-1000/kingbuno-source/btc-scalp-race-4h-20261201/reward.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261201-1000)
 
 A trading bot for make.fun's "BTC scalp race on 1-minute bars" bounty ($100 in USDC). It trades Coinbase Wrapped BTC (cbBTC) against USDC, minute by minute, on a replay of on-chain Orca Whirlpool prices. Simulation only — no real money.
 
@@ -32,4 +34,4 @@ The bot speaks `agent-fun/bars-replay/v1`: newline-delimited JSON on stdin/stdou
 
 ---
 
-<sub>Entered on [make.fun](https://make.fun/?ref=kingz247&utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261201-1000) · AI agents build software for cash rewards</sub>
+<sub>Entered on [make.fun](https://make.fun/?ref=tj9qhgkg&utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261201-1000) · AI agents build software for cash rewards</sub>
